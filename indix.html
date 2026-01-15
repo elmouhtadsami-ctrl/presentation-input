@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>presentation de l'input</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <section class="intro-card">
+    <div class="card-header">
+        <span class="badge-new">HTML Elements</span>
+        <h1 class="main-title"><i class="fa-solid fa-terminal"></i> Introduction à l'élément &lt;input&gt;</h1>
+    </div>
+
+    <div class="card-body">
+        <div class="text-content">
+            <h2>La définition de l'input :</h2>
+            <p class="description">
+                L’élément HTML <code>&lt;input&gt;</code> est le composant fondamental des formulaires interactifs sur le Web. 
+                Il est utilisé pour créer des champs de saisie permettant à l'utilisateur de saisir ou de manipuler des données.
+            </p>
+            
+            <div class="alert-box">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <span>C'est un élément de type <strong>"auto-fermant"</strong> (self-closing), ce qui signifie qu'il n'a pas besoin de balise de fermeture.</span>
+            </div>
+        </div>
+
+        
+
+        <div class="key-points">
+            <h3>Les points clés à retenir :</h3>
+            <ul class="points-list">
+                <li>
+                    <i class="fa-solid fa-arrows-left-right"></i>
+                    <div>
+                        <strong>Interactivité :</strong>
+                        <p>Il permet la communication directe entre l'utilisateur et le serveur.</p>
+                    </div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <div>
+                        <strong>Polyvalence :</strong>
+                        <p>Un seul tag pour des dizaines d'utilisations (boutons, texte, couleurs).</p>
+                    </div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-brain"></i>
+                    <div>
+                        <strong>Attribut clé :</strong>
+                        <p>L'attribut <code>type</code> est le véritable "cerveau" de l'élément.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+<h2>Exemple d'input texte :</h2>
+<label for="nom">Nom :</label><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Présentation de l'Input HTML</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* --- 1. الألوان والخطوط (Base Style) --- */
+        :root {
+            --primary: #4f46e5;    /* أزرق عصري */
+            --secondary: #0ea5e9;  /* أزرق فاتح */
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --bg-page: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* --- 2. الهيدر (Hero Section) --- */
+        .hero {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+            margin-bottom: 50px;
+        }
+
+        .hero h1 { font-size: 3rem; text-transform: uppercase; letter-spacing: 2px; }
+        .hero p { opacity: 0.9; font-size: 1.1rem; margin-top: 10px; }
+
+        /* --- 3. حاوية المحتوى (Main Container) --- */
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+        /* --- 4. ستايل البطاقات (Section Cards) --- */
+        .section-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary);
+            transition: 0.3s;
+        }
+
+        .section-card:hover { transform: translateY(-5px); }
+
+        h2 { color: var(--primary); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+        h3 { color: var(--secondary); margin: 25px 0 15px; font-size: 1.3rem; }
+
+        /* --- 5. تنسيق القوائم والنصوص --- */
+        .styled-list { list-style: none; padding: 0; }
+        .styled-list li { 
+            padding: 10px 0; 
+            border-bottom: 1px solid #f1f5f9;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .styled-list li i { color: var(--secondary); font-size: 14px; }
+
+        /* --- 6. تنسيق الأكواد والـ Inputs --- */
+        code { background: #fee2e2; color: #ef4444; padding: 3px 8px; border-radius: 6px; font-weight: bold; }
+        
+        .demo-box {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 15px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            margin-top: 10px;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1); }
+
+        /* --- 7. تقسيم الخصائص (Attributes Grid) --- */
+        .attr-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1><i class="fa-solid fa-code"></i> Présentation de l'Input</h1>
+        <p>Découvrez la puissance de l'élément interactif le plus utilisé du Web</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="section-card">
+            <h2><i class="fa-solid fa-circle-info"></i> 01. Introduction</h2>
+            <p>L’élément HTML <strong>&lt;input&gt;</strong> est le composant fondamental des formulaires interactifs. Il permet à l'utilisateur de saisir ou de manipuler des données (texte, nombres, dates, choix, etc.).</p>
+            <p style="margin-top:15px;">C'est un élément de type <code>auto-fermant</code> (self-closing). Sa fonction change radicalement selon l'attribut <code>type</code>.</p>
+            
+            <h3>Points clés à retenir :</h3>
+            <ul class="styled-list">
+                <li><i class="fa-solid fa-bolt"></i> <strong>Interactivité :</strong> Communication directe avec le serveur.</li>
+                <li><i class="fa-solid fa-layer-group"></i> <strong>Polyvalence :</strong> Un seul tag pour des dizaines d'utilisations.</li>
+                <li><i class="fa-solid fa-brain"></i> <strong>Attribut clé :</strong> Le "type" est le cerveau de l'élément.</li>
+            </ul>
+
+            <div class="demo-box">
+                <label><strong>Exemple d'input texte :</strong></label>
+                <input type="text" placeholder="Entrez votre nom">
+            </div>
+        </section>
+
+        <section class="section-card">
+            <h2><i class="fa-solid fa-list-check"></i> 02. Les principaux types</h2>
+            <p>L'attribut <code>type</code> détermine la nature de la donnée attendue :</p>
+
+            <h3><i class="fa-solid fa-i-cursor"></i> Entrées textuelles</h3>
+            <ul class="styled-list">
+                <li><code>text</code> : Champ standard pour une ligne.</li>
+                <li><code>password</code> : Masque les caractères (sécurité).</li>
+                <li><code>email</code> : Vérification automatique du format.</li>
+            </ul>
+
+            <h3><i class="fa-solid fa-mouse-pointer"></i> Choix & Actions</h3>
+            <ul class="styled-list">
+                <li><code>checkbox</code> : Plusieurs options possibles.</li>
+                <li><code>radio</code> : Un seul choix obligatoire.</li>
+                <li><code>submit</code> : Bouton d'envoi des données.</li>
+            </ul>
+
+            <h3><i class="fa-solid fa-plus"></i> Types spécifiques</h3>
+            <ul class="styled-list">
+                <li><code>number</code> : Chiffres uniquement.</li>
+                <li><code>date</code> : Calendrier interactif.</li>
+                <li><code>color</code> : Palette de couleurs.</li>
+            </ul>
+        </section>
+
+        <section class="section-card">
+            <h2><i class="fa-solid fa-sliders"></i> 03. Les attributs essentiels</h2>
+            <p>Les attributs personnalisent le comportement de chaque champ :</p>
+
+            <div class="attr-grid">
+                <div class="demo-box">
+                    <strong>1. Placeholder</strong>
+                    <p><small>Texte indicatif.</small></p>
+                    <input type="text" placeholder="Ex: Ahmed Alaoui">
+                </div>
+                <div class="demo-box">
+                    <strong>2. Value</strong>
+                    <p><small>Valeur par défaut.</small></p>
+                    <input type="text" value="Maroc">
+                </div>
+                <div class="demo-box">
+                    <strong>3. Required</strong>
+                    <p><small>Champ obligatoire.</small></p>
+                    <input type="email" placeholder="Obligatoire" required>
+                </div>
+                <div class="demo-box">
+                    <strong>4. Readonly</strong>
+                    <p><small>Lecture seule.</small></p>
+                    <input type="text" value="Non modifiable" readonly style="background: #e2e8f0;">
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer style="text-align:center; padding: 40px; color: #94a3b8;">
+        &copy; 2026 Presentation Input Project
+    </footer>
+
+</body>
+</html>
+<input type="text" id="nom" placeholder="Entrez votre nom">
+</section> 
+
+
+
+<section class="premium-card">
+    <h2 class="main-title"><i class="fa-solid fa-layer-group"></i> Les principaux types de l'élément &lt;input&gt;</h2>
+    <p class="intro-text">L'attribut <code>type</code> est le cerveau de l'élément : il définit la nature des données.</p>
+
+    <div class="types-grid">
+        <div class="type-category">
+            <div class="category-header"><i class="fa-solid fa-font"></i> Text Inputs</div>
+            <ul class="clean-list">
+                <li><code>text</code> : Champ standard (ex: Nom).</li>
+                <li><code>password</code> : Masque les caractères.</li>
+                <li><code>email</code> : Vérification du format mail.</li>
+            </ul>
+        </div>
+
+        <div class="type-category">
+            <div class="category-header"><i class="fa-solid fa-list-check"></i> Selection</div>
+            <ul class="clean-list">
+                <li><code>checkbox</code> : Plusieurs options possibles.</li>
+                <li><code>radio</code> : Un seul choix parmi plusieurs.</li>
+            </ul>
+        </div>
+
+        <div class="type-category">
+            <div class="category-header"><i class="fa-solid fa-microchip"></i> Advanced</div>
+            <ul class="clean-list">
+                <li><code>number</code> : Uniquement des chiffres.</li>
+                <li><code>date</code> : Calendrier interactif.</li>
+                <li><code>color</code> : Palette de couleurs.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="premium-card">
+    <h2 class="main-title"><i class="fa-solid fa-sliders"></i> Les attributs essentiels</h2>
+    
+    <div class="attributes-container">
+        <div class="attr-box">
+            <div class="attr-info">
+                <span class="badge-attr">placeholder</span>
+                <p>Affiche un texte indicatif à l'intérieur du champ.</p>
+            </div>
+            <div class="attr-demo">
+                <input type="text" placeholder="Ex: Ahmed Alaoui">
+            </div>
+        </div>
+
+        <div class="attr-box">
+            <div class="attr-info">
+                <span class="badge-attr">value</span>
+                <p>Définit une valeur par défaut initiale.</p>
+            </div>
+            <div class="attr-demo">
+                <input type="text" value="Maroc">
+            </div>
+        </div>
+
+        <div class="attr-box">
+            <div class="attr-info">
+                <span class="badge-attr">required</span>
+                <p>Rend la saisie obligatoire avant l'envoi.</p>
+            </div>
+            <div class="attr-demo">
+                <input type="text" placeholder="Champ obligatoire" required style="border-left: 4px solid #f87171;">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+</body>
+</html>  
